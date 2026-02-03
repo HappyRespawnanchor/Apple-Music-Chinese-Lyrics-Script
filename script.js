@@ -2,10 +2,9 @@
 // @name         Apple Music 强制中文歌词翻译
 // @description 强制 Apple Music 网页版显示中文翻译。
 // @license MIT-0
-// @namespace    https://tampermonkey.net/
+// @namespace    https://github.com/HappyRespawnanchor/Apple-Music-Chinese-Lyrics-Script
 // @version      0.1
-// @match        https://music.apple.com/*
-// @match        https://beta.music.apple.com/*
+// @match        https://*.music.apple.com/*
 // @run-at       document-start
 // @grant        none
 // ==/UserScript==
